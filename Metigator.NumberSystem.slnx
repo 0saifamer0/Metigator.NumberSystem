@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsumeOurPackage/ConsumeOurPackage.csproj" Id="f290f151-2b31-4c8b-88f5-081e4e516648" />
+  <Project Path="Metigator.NumberSystem.Tests/Metigator.NumberSystem.Tests.csproj" />
+  <Project Path="Metigator.NumberSystem/Metigator.NumberSystem.csproj" />
+</Solution>

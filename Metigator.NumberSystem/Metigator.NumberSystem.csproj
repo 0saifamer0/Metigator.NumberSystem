@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>Saif.NumberSystem</PackageId>
+    <Title>Saif.NumberSystem</Title>
+    <Version>1.0.0</Version>
+    <Authors>Saif Amer</Authors>
+    <Company>Saif Amer</Company>
+    <Product>Saif.NumberSystem</Product>
+    <Description>Convert between numbers in different bases.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+</Project>
